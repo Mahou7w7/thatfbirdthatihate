@@ -1,0 +1,44 @@
+body {
+    background-image: url(stars.jpg);
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+  }
+  label {
+    color: white
+    
+  }
+h1{
+  color:#eb269f;
+  text-shadow: 5px 5px 4px rgba(0, 0, 0, 0.5);
+}
+  #card{
+    width: 70%;
+    background-color: rgb(31, 10, 126);
+    margin: 0 auto;
+    text-align: center;
+    padding: 25px;
+    
+    box-shadow: 0 -4px 8px rgba(0,0,0,0.7);
+    margin-top: 60px;
+     border: 5px solid #7a0e71;
+}
+input{
+    text-align: center;
+     box-shadow: 5px rgba(0,0,0,0.3);
+     margin-top: 15px ;
+     padding: 15px;
+     background-color: #ee4088;
+}
+#botao{
+    background-color: rgb(155, 6, 185);
+    color: aliceblue;
+    font-size: larger;
+    
+}
+#botao:hover{
+  color:#29a3db;
+  background-color: #af16a2;
+}
+
+input:focus {
+  background-color: #f08bdf;
+}
